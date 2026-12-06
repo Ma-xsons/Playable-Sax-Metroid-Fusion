@@ -17,12 +17,13 @@ A lot of them are directly taken from the SA-X sheets you can find online, while
 1. Randomize the rom with MARS"s Randovania
 2. Apply the patch named "playable_sax_randomizer"
 3. Enjoy
+/!\ DO NOT APPLY THE PATCH BEFORE RANDOMIZING YOUR ROM !
 
 # WHY IS THERE 2 VERSIONS OF THE PATCH :
 
-The one named "PLAYABLE_SAX" is made for mf_us_baserom (USA rom) and doesn't increase the file size (8mo)
+"PLAYABLE_SAX" is made for mf_us_baserom (USA rom) and doesn't increase the file size (8mo)
 
-The one named "PLAYABLE_SAX_RANDOMIZER" is SPECIFICALLY made for the MARS Randomizer and increase the file size to 12mo
+"PLAYABLE_SAX_RANDOMIZER" is SPECIFICALLY made for the MARS Randomizer and increase the file size to 12mo
 so it DOESN'T overwrite MARS's assembler.
 
 If you encounter any issues or bugs, feel free to tell me in the comment section of this video : 
