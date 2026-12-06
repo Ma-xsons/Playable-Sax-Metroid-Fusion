@@ -1,8 +1,24 @@
-METROID FUSION : SA-X EDITION
+# PLAYABLE SA-X
+This is the repo for the mod replacing Samus's sprites with the SA-X's one in Metroid Fusion
 
-Finally ! 
-You can play as the SA-X in Metroid Fusion ! 
-I only tested with a USA rom of the game that I renamed : mf_us_baserom, so I invite you to do the same if the patch doesn't work.
+I replaced Fusion's Samus's Sprite with the SA-X one.
 
-DO NOT APPLY ANY OTHER PATCHS ON THE ROM !!!
-If there is any issue feel free to tell me !
+The sprites are mainly based on the sprites sheets found at the spriter-ressource.com
+A lot of them are directly taken from the SA-X sheets you can find online, while others are customs by me.
+
+# HOW TO MAKE IT WORK :
+
+1. Get your own copy of Metroid Fusion (USA) and rename the rom to "mf_us_baserom" 
+2. Apply the patch named "playable_sax"
+3. Enjoy
+
+# 2 VERSIONS OF THE PATCH :
+
+The one named "PLAYABLE_SAX" is made for mf_us_baserom (USA rom) and doesn't increase the file size (8mo)
+
+The one named "PLAYABLE_SAX_RANDOMIZER" is SPECIFICALLY made for the MARS Randomizer and increase the file size to 12mo, so it doesn't overwrite MARS's assembler.
+If you want to use the SA-X's sprite for a randomized rom, you should generate your rom and THEN apply the "playable_sax_randomizer" patch, else you'll encounter issues.
+
+If you encounter any issues or bugs, feel free to tell me in the comment section of this video : 
+
+https://www.youtube.com/watch?v=qX2LaEHX4tw
