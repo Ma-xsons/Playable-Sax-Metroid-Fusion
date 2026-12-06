@@ -16,7 +16,8 @@ A lot of them are directly taken from the SA-X sheets you can find online, while
 
 The one named "PLAYABLE_SAX" is made for mf_us_baserom (USA rom) and doesn't increase the file size (8mo)
 
-The one named "PLAYABLE_SAX_RANDOMIZER" is SPECIFICALLY made for the MARS Randomizer and increase the file size to 12mo, so it doesn't overwrite MARS's assembler.
+The one named "PLAYABLE_SAX_RANDOMIZER" is SPECIFICALLY made for the MARS Randomizer and increase the file size to 12mo
+so it DOESN'T overwrite MARS's assembler.
 If you want to use the SA-X's sprite for a randomized rom, you should generate your rom and THEN apply the "playable_sax_randomizer" patch, else you'll encounter issues.
 
 If you encounter any issues or bugs, feel free to tell me in the comment section of this video : 
