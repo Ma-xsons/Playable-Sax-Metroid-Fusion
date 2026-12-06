@@ -17,6 +17,7 @@ A lot of them are directly taken from the SA-X sheets you can find online, while
 1. Randomize the rom with MARS"s Randovania
 2. Apply the patch named "playable_sax_randomizer"
 3. Enjoy
+
 /!\ DO NOT APPLY THE PATCH BEFORE RANDOMIZING YOUR ROM !
 
 # WHY IS THERE 2 VERSIONS OF THE PATCH :
